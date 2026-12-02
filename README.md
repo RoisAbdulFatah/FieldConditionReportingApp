@@ -98,7 +98,7 @@ Database: `laporan_lapangan.db`, tabel `laporan`
 
 ## Pembuat
 
-- Nama: Rois
+- Nama: Rois Abdul Fatah
 - NIM: 41155050240006
 - Program Studi: Teknik Informatika
 - Kampus: Universitas Langlangbuana, Bandung
