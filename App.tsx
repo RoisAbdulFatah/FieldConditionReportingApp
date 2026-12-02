@@ -105,7 +105,9 @@ export default function LaporanScreen() {
 
   return (
     <SafeAreaView style={styles.container}>
+      <Text style={styles.header}></Text>
       <Text style={styles.header}>Laporan Kondisi Lapangan</Text>
+      <Text>Made by Rois Abdul Fatah</Text>
 
       {/* FORM INPUT */}
       <View style={styles.formCard}>
