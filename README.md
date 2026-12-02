@@ -19,16 +19,15 @@ Aplikasi mobile berbasis **React Native (Expo)** dengan **TypeScript** untuk men
 | Framework | React Native + Expo |
 | Bahasa | TypeScript (`.ts` / `.tsx`) |
 | Database | SQLite via `expo-sqlite` (API async modern, SDK 51+) |
-| Build APK | EAS Build |
 
 ## Struktur Proyek
 
 ```
-LaporanLapangan/
+laporan-lapangan/
 ├── App.tsx          # Antarmuka utama (form + daftar laporan)
 ├── database.ts      # Inisialisasi database & fungsi CRUD
+├── screenshots/     # Dokumentasi tampilan aplikasi
 ├── app.json         # Konfigurasi Expo
-├── eas.json         # Konfigurasi build APK
 ├── package.json
 └── README.md
 ```
@@ -45,7 +44,7 @@ Database: `laporan_lapangan.db`, tabel `laporan`
 | deskripsi | TEXT | Catatan temuan |
 | tanggal | TEXT | Waktu laporan dibuat |
 
-## Cara Menjalankan (Development)
+## Cara Menjalankan
 
 1. Pasang [Node.js](https://nodejs.org) (LTS) dan [Git](https://git-scm.com).
 2. Clone repositori:
@@ -63,16 +62,6 @@ Database: `laporan_lapangan.db`, tabel `laporan`
    ```
 5. Scan QR code dengan aplikasi **Expo Go** di HP (satu jaringan Wi-Fi dengan laptop), atau tekan `a` untuk emulator Android.
 
-## Cara Build APK
-
-```bash
-npm install -g eas-cli
-eas login
-eas build -p android --profile preview
-```
-
-Setelah build selesai, unduh file `.apk` dari link yang diberikan, lalu pasang di HP Android.
-
 ## Cara Penggunaan
 
 1. Isi **Lokasi / Titik Pantau**.
@@ -83,11 +72,29 @@ Setelah build selesai, unduh file `.apk` dari link yang diberikan, lalu pasang d
 
 ## Screenshot
 
-Tambahkan screenshot aplikasi di folder `screenshots/` lalu tampilkan di sini:
+### 1. Tampilan Awal
+![Tampilan Awal](screenshots/1-Tampilan.jpeg)
 
-```
-![Tampilan Utama](screenshots/home.png)
-```
+### 2. Create (Tambah Data)
+| Mengisi Data | Berhasil Disimpan |
+|---|---|
+| ![Create Data](screenshots/2-CreateData.jpeg) | ![Create Success](screenshots/2-CreateSuccess.jpeg) |
+
+### 3. Read (Tampil Data)
+![Read Data](screenshots/3-ReadData.jpeg)
+
+### 4. Update (Edit Data)
+| Mengubah Data | Berhasil Diperbarui |
+|---|---|
+| ![Edit Data](screenshots/4-EditData.jpeg) | ![Edit Success](screenshots/4-EditSuccess.jpeg) |
+
+### 5. Delete (Hapus Data)
+| Konfirmasi Hapus | Berhasil Dihapus |
+|---|---|
+| ![Delete Data](screenshots/5-DeleteData.jpeg) | ![Delete Success](screenshots/5-DeleteSuccess.jpeg) |
+
+### 6. Validasi Field Kosong
+![Field Kosong](screenshots/6-FieldKosong.jpeg)
 
 ## Pembuat
 
