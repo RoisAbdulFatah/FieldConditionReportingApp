@@ -73,28 +73,28 @@ Database: `laporan_lapangan.db`, tabel `laporan`
 ## Screenshot
 
 ### 1. Tampilan Awal
-![Tampilan Awal](screenshots/1-Tampilan.jpeg)
+![Tampilan Awal](screenshot/1-Tampilan.jpeg)
 
 ### 2. Create (Tambah Data)
 | Mengisi Data | Berhasil Disimpan |
 |---|---|
-| ![Create Data](screenshots/2-CreateData.jpeg) | ![Create Success](screenshots/2-CreateSuccess.jpeg) |
+| ![Create Data](screenshot/2-CreateData.jpeg) | ![Create Success](screenshot/2-CreateSuccess.jpeg) |
 
 ### 3. Read (Tampil Data)
-![Read Data](screenshots/3-ReadData.jpeg)
+![Read Data](screenshot/3-ReadData.jpeg)
 
 ### 4. Update (Edit Data)
 | Mengubah Data | Berhasil Diperbarui |
 |---|---|
-| ![Edit Data](screenshots/4-EditData.jpeg) | ![Edit Success](screenshots/4-EditSuccess.jpeg) |
+| ![Edit Data](screenshot/4-EditData.jpeg) | ![Edit Success](screenshot/4-EditSuccess.jpeg) |
 
 ### 5. Delete (Hapus Data)
 | Konfirmasi Hapus | Berhasil Dihapus |
 |---|---|
-| ![Delete Data](screenshots/5-DeleteData.jpeg) | ![Delete Success](screenshots/5-DeleteSuccess.jpeg) |
+| ![Delete Data](screenshot/5-DeleteData.jpeg) | ![Delete Success](screenshot/5-DeleteSuccess.jpeg) |
 
 ### 6. Validasi Field Kosong
-![Field Kosong](screenshots/6-FieldKosong.jpeg)
+![Field Kosong](screenshot/6-FieldKosong.jpeg)
 
 ## Pembuat
 
